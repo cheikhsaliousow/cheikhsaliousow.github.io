@@ -28,17 +28,11 @@
       'hero.cta.projects': 'Explore projects',
       'hero.cta.contact': 'Get in touch',
       'hero.based': 'Based in Senegal · Working worldwide',
-      'hero.card.title': 'Studio overview',
-      'hero.preview.bottom': '39 Countries · 137 Hubs',
-      'hero.card.coach.meta': 'Bus tycoon · Android',
-      'hero.card.coach.status': 'On Google Play',
-      'hero.chip.countries': 'Countries',
-      'hero.chip.hubs': 'Hubs',
-      'hero.chip.products': 'Product',
-      'stats.countries': 'Countries',
-      'stats.hubs': 'Hubs',
-      'stats.products': 'Product',
-      'stats.independent': 'Independent',
+      'hero.studio.badge': 'INDEPENDENT STUDIO · 2026',
+      'hero.studio.motto': 'Realistic management games & tailored digital products.',
+      'hero.fact1': '100% Independent',
+      'hero.fact2': 'Based in Senegal',
+      'hero.fact3': '1 Game published',
       'projects.eyebrow': 'Portfolio',
       'projects.title': 'Games & Applications',
       'projects.subtitle': 'A closer look at Euro Coach Manager: Bus Tycoon.',
@@ -63,8 +57,8 @@
       'about.faq.caption': 'Studio FAQ',
       'about.faq1.q': 'What makes Rebellion Dev different?',
       'about.faq1.a': 'We stay <span class="accent-text">independent and hands-on</span>: every system is designed in-house, tested on real devices and tuned to stay fast, even offline.',
-      'about.faq2.q': 'What is Euro Coach Manager?',
-      'about.faq2.a': '<span class="accent-text">Euro Coach Manager: Bus Tycoon</span> is a mobile management game spanning 39 countries and 137 hubs, available now on Google Play.',
+      'about.faq2.q': 'What do you create?',
+      'about.faq2.a': 'We design <span class="accent-text">realistic management games</span> and <span class="accent-text">tailored digital products</span>, from core systems and interface design to polished mobile experiences.',
       'about.faq3.q': 'Do you build custom mobile apps?',
       'about.faq3.a': 'Yes — from order tracking and catalog management to offline-first PWAs, we build <span class="accent-text">focused tools</span> around real business needs.',
       'about.faq4.q': 'Where is the studio based?',
@@ -78,8 +72,8 @@
       'contact.copy.aria': 'Copy email address',
       'contact.copy.failed': 'Copy failed — select the address manually.',
       'contact.legal.caption': 'Legal',
-      'contact.legal.title': 'Privacy policies',
-      'contact.legal.desc': 'Privacy policy for Euro Coach Manager.',
+      'contact.legal.title': 'Privacy & legal',
+      'contact.legal.desc': 'Privacy information for Rebellion Dev products.',
       'contact.legal.privacy': 'Privacy Policy',
       'contact.legal.note': 'For any privacy request, contact us at the email above.',
       'footer.tagline': 'Independent game & app studio.',
@@ -102,17 +96,11 @@
       'hero.cta.projects': 'Voir les projets',
       'hero.cta.contact': 'Me contacter',
       'hero.based': 'Basé au Sénégal · Disponible à l’international',
-      'hero.card.title': 'Vue du studio',
-      'hero.preview.bottom': '39 pays · 137 hubs',
-      'hero.card.coach.meta': 'Tycoon de bus · Android',
-      'hero.card.coach.status': 'Sur Google Play',
-      'hero.chip.countries': 'Pays',
-      'hero.chip.hubs': 'Hubs',
-      'hero.chip.products': 'Produit',
-      'stats.countries': 'Pays',
-      'stats.hubs': 'Hubs',
-      'stats.products': 'Produit',
-      'stats.independent': 'Indépendant',
+      'hero.studio.badge': 'STUDIO INDÉPENDANT · 2026',
+      'hero.studio.motto': 'Jeux de gestion réalistes & créations numériques sur mesure.',
+      'hero.fact1': '100 % Indépendant',
+      'hero.fact2': 'Basé au Sénégal',
+      'hero.fact3': '1 Jeu publié',
       'projects.eyebrow': 'Portfolio',
       'projects.title': 'Jeux & Applications',
       'projects.subtitle': 'Focus sur Euro Coach Manager : Bus Tycoon.',
@@ -137,8 +125,8 @@
       'about.faq.caption': 'FAQ du studio',
       'about.faq1.q': 'Qu’est-ce qui distingue Rebellion Dev ?',
       'about.faq1.a': 'Nous restons <span class="accent-text">indépendants et impliqués</span> : chaque système est conçu en interne, testé sur de vrais appareils et optimisé pour rester rapide, même hors ligne.',
-      'about.faq2.q': 'Qu’est-ce qu’Euro Coach Manager ?',
-      'about.faq2.a': '<span class="accent-text">Euro Coach Manager: Bus Tycoon</span> est un jeu de gestion mobile qui s’étend sur 39 pays et 137 hubs, disponible sur Google Play.',
+      'about.faq2.q': 'Que créez-vous ?',
+      'about.faq2.a': 'Nous concevons des <span class="accent-text">jeux de gestion réalistes</span> et des <span class="accent-text">produits numériques sur mesure</span>, de la conception des systèmes et de l’interface jusqu’à des expériences mobiles soignées.',
       'about.faq3.q': 'Créez-vous des applications mobiles sur mesure ?',
       'about.faq3.a': 'Oui — du suivi des commandes à la gestion de catalogue jusqu’aux PWA hors-ligne, nous concevons des <span class="accent-text">outils ciblés</span> autour de vrais besoins métier.',
       'about.faq4.q': 'Où se trouve le studio ?',
@@ -152,8 +140,8 @@
       'contact.copy.aria': 'Copier l’adresse e-mail',
       'contact.copy.failed': 'Copie impossible — sélectionnez l’adresse manuellement.',
       'contact.legal.caption': 'Légal',
-      'contact.legal.title': 'Politiques de confidentialité',
-      'contact.legal.desc': 'Politique de confidentialité d’Euro Coach Manager.',
+      'contact.legal.title': 'Confidentialité & légal',
+      'contact.legal.desc': 'Informations de confidentialité pour les produits Rebellion Dev.',
       'contact.legal.privacy': 'Politique de confidentialité',
       'contact.legal.note': 'Pour toute demande liée à la confidentialité, écrivez-nous à l’adresse ci-dessus.',
       'footer.tagline': 'Studio indépendant de jeux & d’applications.',
@@ -327,6 +315,7 @@
 
     items.forEach(item => {
       const trigger = item.querySelector('.accordion-trigger');
+      setItemOpen(item, item.classList.contains('is-open'));
       if (!trigger) return;
       trigger.addEventListener('click', () => {
         const wasOpen = item.classList.contains('is-open');
@@ -357,7 +346,7 @@
     revealItems.forEach(item => revealObserver.observe(item));
   }
 
-  /* ── Cartes projets : halo chaud discret + inclinaison douce ── */
+  /* ── Carte projet : halo bleu discret + inclinaison douce ── */
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (finePointer && !reduceMotion) {
     document.querySelectorAll('.project-card').forEach(card => {
@@ -375,7 +364,7 @@
         if (!frame) {
           frame = window.requestAnimationFrame(() => {
             frame = 0;
-            const maxTilt = 2.1;
+            const maxTilt = 1.8;
             card.style.setProperty('--ry', `${((px - 0.5) * maxTilt * 2).toFixed(2)}deg`);
             card.style.setProperty('--rx', `${((0.5 - py) * maxTilt * 2).toFixed(2)}deg`);
           });
